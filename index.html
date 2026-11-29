@@ -12,7 +12,7 @@
 <script>
 // Isi Project URL dan Publishable Key Supabase milikmu di konfigurasi ini.
 const SUPABASE_URL="https://uxcsxiatfawdsrcdmvjn.supabase.co";
-const SUPABASE_KEY="sb_publishable_NPQzAIkewvNMDHhvzsrBzA_rQZB1N9m";
+const SUPABASE_KEY="sb_publishable_tt9XCjR-zJMbw83_o0Zahw_ELjLGUX2";
 const sb=(window.supabase && SUPABASE_KEY.startsWith("sb_publishable_"))?window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY):null;
 let supaSession=null;
 const STORE='bread3_data_v1',PROG='bread3_progress_v1',PINKEY='bread3_creator_pin_hash';let data={categories:[],materials:[],quizzes:[]},published={categories:[],materials:[],quizzes:[]},progress={history:[],bookmarks:[],read:[]};let tab='home',currentQuiz=null,quizRun=null,viewMaterial=null,editingMaterial=null,editingQuiz=null,creatorUnlocked=sessionStorage.getItem('bread3_creator_unlocked')==='1',lockScreen=false;
